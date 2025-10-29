@@ -1,0 +1,11 @@
+name: multi_package_workspace
+
+packages:
+  - entity
+  - local_storage
+  - network
+  - presentation
+  - usecase
+
+melos:
+  useRootAsPackage: true
